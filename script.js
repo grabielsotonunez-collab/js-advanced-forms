@@ -52,3 +52,27 @@ campos.forEach((campo) => {
     mostrarError(campo);
   });
 });
+
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+
+  validarPassword();
+
+  campos.forEach((campo) => {
+    validarCampo(campo);
+    mostrarError(campo);
+  });
+
+  if (form.checkValidity()) {
+    const formData = {};
+
+    campos.forEach((campo) => {
+      formData[campo.name] = campo.type === "checkbox" ? campo.checked : campo.value;
+    });
+
+    console.table(formData);
+  }
+});
+
+
