@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validación de formularios</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Registro</h1>
+
+  <form id="registroForm" novalidate>
+    <label for="nombre">Nombre completo</label>
+    <input id="nombre" name="nombreCompleto" type="text" required>
+    <small id="error-nombre" class="error-msg"></small>
+
+    <label for="usuario">Nombre de usuario</label>
+    <input id="usuario" name="usuario" type="text" required pattern="[A-Za-z0-9_]{4,15}" title="Use de 4 a 15 caracteres: letras, números o guion bajo.">
+    <small id="error-usuario" class="error-msg"></small>
+
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required>
+    <small id="error-email" class="error-msg"></small>
+
+    <label for="fechaNacimiento">Fecha de nacimiento</label>
+    <input id="fechaNacimiento" name="fechaNacimiento" type="date" required>
+    <small id="error-fechaNacimiento" class="error-msg"></small>
+
+    <label for="pais">País</label>
+    <select id="pais" name="pais" required>
+      <option value="">Seleccione un país</option>
+      <option value="Peru">Perú</option>
+      <option value="Colombia">Colombia</option>
+      <option value="Ecuador">Ecuador</option>
+      <option value="Chile">Chile</option>
+    </select>
+    <small id="error-pais" class="error-msg"></small>
+
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" required minlength="8">
+    <small id="error-password" class="error-msg"></small>
+
+    <label for="confirmarPassword">Confirmar Password</label>
+    <input id="confirmarPassword" name="confirmarPassword" type="password" required>
+    <small id="error-confirmarPassword" class="error-msg"></small>
+
+    <label>
+      <input id="terminos" name="aceptaTerminos" type="checkbox" required>
+      Acepto términos y condiciones
+    </label>
+    <small id="error-terminos" class="error-msg"></small>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>

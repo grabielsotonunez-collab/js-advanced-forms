@@ -1,0 +1,34 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 560px;
+  margin: 40px auto;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+input,
+select,
+button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.input-error {
+  border: 2px solid red;
+  box-shadow: 0 0 4px rgba(255, 0, 0, 0.4);
+}
+
+.input-success {
+  border: 2px solid green;
+  box-shadow: 0 0 4px rgba(0, 128, 0, 0.4);
+}
+
+.error-msg {
+  min-height: 18px;
+  color: red;
+  font-size: 14px;
+}
